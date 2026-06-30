@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Padma - Your Personal To-Do List Manager</string>
+    <string name="title_activity_main">Padma - Your Personal To-Do List Manager</string>
+    <string name="package_name">com.padma.todo</string>
+    <string name="custom_url_scheme">com.padma.todo</string>
+</resources>
